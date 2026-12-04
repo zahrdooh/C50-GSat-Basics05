@@ -74,11 +74,24 @@ namespace C50_GSat_Basics05
             #endregion
 
             #region question8
-            string genreText = "Science";
+            //string genreText = "Science";
 
-            Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
+            //Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
 
-            Console.WriteLine(genre);
+            //Console.WriteLine(genre);
+            #endregion
+
+            #region question9
+            string genreText = "Mystery";
+
+            if (Enum.TryParse(genreText, out Genre genre))
+            {
+                Console.WriteLine(genre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
             #endregion
         }
     }
