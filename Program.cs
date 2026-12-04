@@ -62,9 +62,17 @@ namespace C50_GSat_Basics05
 
             #region question6
 
-            int genreNumber = 1;
-            Genre genre = (Genre)genreNumber;
-            Console.WriteLine(genre);
+            //int genreNumber = 1;
+            //Genre genre = (Genre)genreNumber;
+            //Console.WriteLine(genre);
+            #endregion
+
+            #region question7
+            Genre genre = Genre.Fiction;
+
+            string genreText = genre.ToString();
+
+            Console.WriteLine(genreText);
             #endregion
         }
     }
