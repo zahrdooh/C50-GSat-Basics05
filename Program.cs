@@ -6,17 +6,27 @@ namespace C50_GSat_Basics05
     {
         class Book
         {
-            private string password = "secret";
+           // private string password = "secret";
+            internal int copiesInStock = 5;
         }
         static void Main(string[] args)
         {
             #region question1
-            Book book = new Book();
+            //Book book = new Book();
 
-            Console.WriteLine(book.password);
+            //Console.WriteLine(book.password);
             //Error occurs!The code will not compile.
             //Why? Because password is declared as private, it can only be accessed inside the Book class.
             //Main() is outside the class,
+            #endregion
+
+            #region question2
+            Book book = new Book();
+
+            Console.WriteLine(book.copiesInStock);
+            // Yes, it compiles successfully.
+           //Because internal allows access from anywhere within the same assembly(project).
+
             #endregion
         }
     }
