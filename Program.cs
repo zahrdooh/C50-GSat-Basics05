@@ -10,13 +10,13 @@ namespace C50_GSat_Basics05
             NonFiction,
             Science
         }
-        class Book
-        {
+        //class Book
+        //{
             // private string password = "secret";
             //internal int copiesInStock = 5;
             //public string? Title;
-            public Genre Genre;
-        }
+            //public Genre Genre;
+        //}
         static void Main(string[] args)
         {
             #region question1
@@ -55,9 +55,16 @@ namespace C50_GSat_Basics05
             #endregion
 
             #region question5
-                Console.WriteLine((int)Genre.Fiction);
-                Console.WriteLine((int)Genre.NonFiction);
-                Console.WriteLine((int)Genre.Science);
+            //Console.WriteLine((int)Genre.Fiction);
+            //Console.WriteLine((int)Genre.NonFiction);
+            //Console.WriteLine((int)Genre.Science);
+            #endregion
+
+            #region question6
+
+            int genreNumber = 1;
+            Genre genre = (Genre)genreNumber;
+            Console.WriteLine(genre);
             #endregion
         }
     }
