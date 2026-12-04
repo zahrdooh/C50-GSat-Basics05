@@ -6,8 +6,9 @@ namespace C50_GSat_Basics05
     {
         class Book
         {
-           // private string password = "secret";
-            internal int copiesInStock = 5;
+            // private string password = "secret";
+            //internal int copiesInStock = 5;
+            public string? Title;
         }
         static void Main(string[] args)
         {
@@ -21,11 +22,20 @@ namespace C50_GSat_Basics05
             #endregion
 
             #region question2
+            //Book book = new Book();
+
+            //Console.WriteLine(book.copiesInStock);
+            // Yes, it compiles successfully.
+            //Because internal allows access from anywhere within the same assembly(project).
+
+            #endregion
+
+            #region question3
             Book book = new Book();
 
-            Console.WriteLine(book.copiesInStock);
-            // Yes, it compiles successfully.
-           //Because internal allows access from anywhere within the same assembly(project).
+            book.Title = "Clean Code";
+
+            Console.WriteLine(book.Title);
 
             #endregion
         }
