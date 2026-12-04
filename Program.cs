@@ -4,11 +4,18 @@ namespace C50_GSat_Basics05
 {
     internal class Program
     {
+        enum Genre
+        {
+            Fiction,
+            NonFiction,
+            Science
+        }
         class Book
         {
             // private string password = "secret";
             //internal int copiesInStock = 5;
-            public string? Title;
+            //public string? Title;
+            public Genre Genre;
         }
         static void Main(string[] args)
         {
@@ -31,12 +38,20 @@ namespace C50_GSat_Basics05
             #endregion
 
             #region question3
+            //Book book = new Book();
+
+            //book.Title = "Clean Code";
+
+            //Console.WriteLine(book.Title);
+
+            #endregion
+
+            #region question4
             Book book = new Book();
 
-            book.Title = "Clean Code";
+            book.Genre = Genre.Science;
 
-            Console.WriteLine(book.Title);
-
+            Console.WriteLine(book.Genre);
             #endregion
         }
     }
