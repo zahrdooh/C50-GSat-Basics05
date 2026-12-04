@@ -47,11 +47,17 @@ namespace C50_GSat_Basics05
             #endregion
 
             #region question4
-            Book book = new Book();
+            //Book book = new Book();
 
-            book.Genre = Genre.Science;
+            //book.Genre = Genre.Science;
 
-            Console.WriteLine(book.Genre);
+            //Console.WriteLine(book.Genre);
+            #endregion
+
+            #region question5
+                Console.WriteLine((int)Genre.Fiction);
+                Console.WriteLine((int)Genre.NonFiction);
+                Console.WriteLine((int)Genre.Science);
             #endregion
         }
     }
